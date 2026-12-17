@@ -8,3 +8,4 @@ desktop.ini
 .env.local
 *.local
 .herenow/
+.wrangler/
