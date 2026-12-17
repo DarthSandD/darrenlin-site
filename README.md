@@ -1,9 +1,11 @@
-# Darren Labs — Agentic AI Studio
+# Darren Lieu personal site
 
-Company site for Darren Labs. Live at https://darrenlin.pages.dev/
+Personal site for Darren Lieu (Tri Adi Setiawan), founder of Darren Labs.
 
-Deployed on Cloudflare Pages (`darrenlin` project). Static HTML/CSS/JS, zero build step.
+Live at https://darrenlin.pages.dev/
 
-Flagships: VoltWorks Power + AI Architecture Patterns. Interactive 3D: Three.js with 2D fallback.
+Darren Labs company site: https://darrenlabs.pages.dev/
 
-The previous personal portfolio is preserved on the `backup/personal-portfolio` branch.
+## Support
+
+Use [GitHub Issues](https://github.com/DarthSandD/darrenlin-site/issues) for site bugs. For Darren Labs projects and contact routes, see [darrenlabs.pages.dev](https://darrenlabs.pages.dev/).
